@@ -1,6 +1,6 @@
 {
   "name": "Chas Academy: Enterprise Software Engineering",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "image": "mcr.microsoft.com/devcontainers/universal:6",
   "hostRequirements": {
     "cpus": 4,
     "memory": "16gb",
