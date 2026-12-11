@@ -21,6 +21,6 @@
   "postStartCommand": "bash .devcontainer/cline-defaults.sh",
   "containerEnv": {
     "OPENROUTER_BASE_URL": "https://openrouter.ai/api/v1",
-    "OPENROUTER_MODEL": "google/gemini-4-argon"
+    "OPENROUTER_MODEL": "google/gemini-4-neon"
   }
 }
