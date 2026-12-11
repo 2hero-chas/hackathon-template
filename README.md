@@ -10,8 +10,8 @@ fast i devcontainern och Codespacen faktureras kursens organisation, inte ditt e
 - Copilot och VS Codes inbyggda chatt är avstängda.
 - Nyckeln finns i miljövariabeln `OPENROUTER_API_KEY` och adressen i `OPENROUTER_BASE_URL`.
   Lägg **aldrig** nyckeln i koden, i git eller i en AI-konversation.
-- En Codespace som skapades innan något ändrats i `.devcontainer/` behöver
-  **Codespaces: Rebuild Container**.
+- När `.devcontainer/` har ändrats: kör `git pull` och starta om Codespacen (stoppa och starta den igen).
+  Det räcker. Du behöver inte välja **Rebuild Container**, även om VS Code erbjuder det efter en pull.
 
 ## Google Cloud i Codespacen
 
