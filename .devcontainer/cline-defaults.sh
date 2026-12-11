@@ -65,3 +65,7 @@ with open(marker_path, "w") as f:
 
 print("✓ Cline: OpenRouter", state["actModeOpenRouterModelId"], "key from secret" if key else "key not set: paste it from your 2Hero page")
 PY
+
+# The Google Cloud CLI, for the participant's own GCP project. Here too, because this script is what runs on
+# every start: a Codespace made before gcloud.sh existed installs it at its next start.
+bash "$(dirname "$0")/gcloud.sh" || echo "Google Cloud CLI install failed; run: bash .devcontainer/gcloud.sh" >&2

@@ -13,6 +13,15 @@ fast i devcontainern och Codespacen faktureras kursens organisation, inte ditt e
 - En Codespace som skapades innan något ändrats i `.devcontainer/` behöver
   **Codespaces: Rebuild Container**.
 
+## Google Cloud i Codespacen
+
+- `gcloud`, `bq` och `gsutil` installeras automatiskt (`.devcontainer/gcloud.sh`). En Codespace som fanns
+  sedan tidigare får dem efter `git pull` och en omstart av Codespacen.
+- Logga in med kontot och projektet som din sida på app.2hero.dev visar under **Google Cloud (GCP) Team Project**:
+  `gcloud auth login <ditt användarnamn>@member.2hero.dev --no-launch-browser` och sedan
+  `gcloud config set project <ditt projekt>`.
+- Projektet är ditt eget och har ett kostnadstak. Stäng av det du inte använder.
+
 ## Labbet (lektion 3)
 
 Bygg en full-stack AI-app med AI, ett steg i taget:
